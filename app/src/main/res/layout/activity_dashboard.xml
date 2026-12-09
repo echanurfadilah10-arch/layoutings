@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    tools:context=".DashboardActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingVertical="28dp">
+
+        <Button
+            android:id="@+id/btnProfilOrganisasi"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:backgroundTint="#6200EE"
+            android:text="PROFIL ORGANISASI"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnRegisterOnline"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#6200EE"
+            android:text="REGISTER ONLINE"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnNilaiWawancara"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#6200EE"
+            android:text="NILAI WAWANCARA"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/ivLogoInstansi"
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:layout_marginTop="20dp"
+            android:contentDescription="Logo Instansi"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_splash_logo" />
+
+        <ImageView
+            android:id="@+id/ivFotoGedung"
+            android:layout_width="match_parent"
+            android:layout_height="175dp"
+            android:layout_marginTop="18dp"
+            android:contentDescription="Foto Gedung"
+            android:scaleType="centerCrop"
+            android:src="@drawable/foto_gedung" />
+
+        <Button
+            android:id="@+id/btnTentangAplikasi"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#6200EE"
+            android:text="TENTANG APLIKASI"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnKomentar"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#6200EE"
+            android:text="KOMENTAR"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>
